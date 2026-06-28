@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Michroma&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Aldrich&family=Caveat:wght@400..700&family=Michroma&family=Shadows+Into+Light&display=swap');
+
+
+
+.darkclass{
+    background: linear-gradient(rgb(0, 0, 22),rgb(0, 0, 39),rgb(0, 0, 52));
+    background-repeat: no-repeat;
+    background-position: fixed;
+    min-height: 100vh;
+    
+    
+}
+
+.lightclass{
+    background: linear-gradient(rgb(56, 56, 87),rgb(83, 83, 131),rgb(131, 131, 209));
+    background-repeat: no-repeat;
+    background-position: fixed;
+    min-height: 100vh;
+    
+    
+}
+
+
+
+
+#head{
+    display: flex;
+    justify-content: space-between;
+    gap:60px;
+}
+
+#userbox{
+    display:flex;
+    justify-content: center;
+    margin-top: 100px ;
+    gap:5px;
+}
+
+#userinp{
+    width:250px;
+    height: 25px;
+    border: solid 5px black;
+    border-radius: 5px;
+    background-color: beige;
+}
+
+#submitbtn{
+    width: auto;
+    color: white;
+    background-color: black;
+    border: none;
+    height: 35px;
+    padding:10px 15px;
+    border-radius: 5px;
+    font-size: 1.1em;
+}
+
+#submitbtn:hover{
+    background-color: rgb(31, 31, 31);
+    cursor: pointer;
+}
+
+
+#profilecard{
+    width:700px;
+    margin:50px auto;
+    padding:20px;
+    border:5px solid black;
+    border-radius:10px;
+    color:white;
+    background-color: rgba(206, 155, 200, 0.7);
+}
+
+.top{
+    display:flex;
+    gap:40px;
+    align-items:flex-start;
+    font-family: Aldrich;
+}
+
+#profilephoto{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+}
+
+#info{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+#info h1{
+    font-family: Michroma;
+    
+}
+#info p{
+    margin:0;
+    font-size: 1.5em;
+}
+
+#repos{
+    margin-top:30px;
+    font-family: Aldrich;
+    padding:15px;
+    font-size: 1.2em;
+}
+
+.hidden{
+    display: none;
+}
+
+#gitlink{
+    color:rgb(207, 235, 104);
+    text-decoration: none;
+}
+
+
+
+#gitlink:hover{
+    color: rgb(0, 0, 0);
+    font-size: large;
+}
+
+#gitlink:active{
+    color:red;
+}
+
+
+
+#horn{
+    color:rgb(159, 159, 159);
+
+}
+
+
+#darkmode{
+    color:rgb(159, 159, 159);
+}
+
+#darkmode:hover{
+    color: rgb(87, 87, 87);
+}
+
+#horn:hover{
+    color: rgb(87, 87, 87);
+}
